@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "root": "docs/content",
+  "id": "tiktok-live-games",
+  "name": "TikTok 游戏大厅",
+  "theme": "paper",
+  "accent": "lime",
+  "aiCopy": false,
+  "target": "blank",
+  "icon": "icon.png",
+  "include": [
+    "games/player/assets"
+  ],
+  "items": [
+    {
+      "id": "hongxian",
+      "title": "红线弹射",
+      "section": "游戏",
+      "category": "赛车",
+      "mode": "interactive",
+      "featured": true,
+      "action": "开始游戏",
+      "subtitle": "直线加速 · 单人",
+      "summary": "绿灯起步，绿区升挡，赢下 402 米直线对决。",
+      "guide": "首次推荐新手试驾。三盏灯自动倒数。全绿后点空格或右下键起步，抢跑输一趟。指针进绿区再点同一个键升挡，别长按。点左下键或按 N 增压一次。",
+      "url": "games/player/index.html?game=hongxian",
+      "banner": "banners/hongxian.webp",
+      "focusY": 72
+    },
+    {
+      "id": "xueyue",
+      "title": "雪跃",
+      "section": "游戏",
+      "category": "滑雪",
+      "mode": "interactive",
+      "featured": true,
+      "action": "开始游戏",
+      "subtitle": "单板飞跃 · 单人 / 双人分屏",
+      "summary": "躲横风、踩泉眼、抢道具，在十二座雪场争第一。",
+      "guide": "按 Enter 开赛。按住 ↓ 蓄力，松开泄力，发令时在绿区最快。左右选线，空格起跳，按住 ↓ 后翻，松开收板，落稳再加速。按 ↑ 用道具。",
+      "url": "games/xueyue/index.html",
+      "banner": "banners/xueyue.webp"
+    },
+    {
+      "id": "jidan",
+      "title": "恐龙集蛋",
+      "section": "游戏",
+      "category": "冒险",
+      "mode": "interactive",
+      "featured": true,
+      "action": "开始游戏",
+      "subtitle": "收集闯关 · 单人",
+      "summary": "穿过风车牧场，收集彩蛋，挑战四个世界的首领。",
+      "guide": "拖动或按 A、D 转向，空格释放技能，E 使用双生蛋。开发者模式可以跳关测试。",
+      "url": "games/player/index.html?game=jidan",
+      "banner": "banners/jidan.webp"
+    },
+    {
+      "id": "buding",
+      "title": "布丁快送",
+      "section": "游戏",
+      "category": "赛车",
+      "mode": "interactive",
+      "featured": true,
+      "action": "开始游戏",
+      "subtitle": "限时配送 · 单人",
+      "summary": "帮柯基救回滑到盘边的布丁，跑遍六章，赚金币改装小车。",
+      "guide": "自动加速，左右键或 A、D 转向，空格刹车。手机按箭头或左手拖动，右手刹车。",
+      "url": "games/player/index.html?game=buding",
+      "banner": "banners/buding.webp",
+      "focusY": 32
+    },
+    {
+      "id": "duangang",
+      "title": "断港狂飙",
+      "section": "游戏",
+      "category": "赛车",
+      "mode": "interactive",
+      "featured": true,
+      "action": "开始游戏",
+      "subtitle": "改道竞速 · 单人",
+      "summary": "跟车蓄能，等对手锁定高架，再放桥抢内线。",
+      "guide": "自动加速，A、D 转向，S 刹车。尾流满格后在改道区按 E 或空格落桥。触屏左手横拖，右手点落桥。",
+      "url": "games/player/index.html?game=duangang",
+      "banner": "banners/duangang.webp"
+    }
+  ]
+}

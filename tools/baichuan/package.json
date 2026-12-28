@@ -1,0 +1,14 @@
+{
+  "name": "@vitro/baichuan-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "exports": "./index.mjs",
+  "bin": { "baichuan-showcase": "./cli.mjs" },
+  "files": ["cli.mjs", "index.mjs", "lib/", "ui/"],
+  "scripts": {
+    "test": "node --test tests/site.test.mjs",
+    "test:browser": "node --test tests/浏览器复核.mjs"
+  }
+}
